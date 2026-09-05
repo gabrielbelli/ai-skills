@@ -11,6 +11,11 @@ can use them.
 |---|---|
 | [`kiss`](skills/kiss/SKILL.md) | Adversarial simplification pass over a repo, an architecture, or a piece of writing. Biased towards deletion. Fixes the obvious things itself and only escalates what needs a human opinion. |
 | [`claudesplaining`](skills/claudesplaining/SKILL.md) | Turns work-in-progress — a plan, a diff, an incident, an error — into one dense reference note you can eye-scan in under a minute. |
+| [`linear-views`](skills/linear-views/SKILL.md) | Drives Linear's custom views from the GraphQL API — issue and project views, pinned into sidebar folders, with subscriptions that ping you when something lands in one. Introspects and dry-runs against the live workspace instead of guessing the schema. |
+
+`linear-views` needs a `LINEAR_API_KEY` in the environment. It covers issue views,
+project views, pinning to the sidebar, sidebar folders and view subscriptions —
+the whole surface, none of which Linear's MCP server exposes.
 
 `claudesplaining` writes into an Obsidian vault because that is where my notes
 live. The note format is the useful part and it is not tied to Obsidian; the
