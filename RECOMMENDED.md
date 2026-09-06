@@ -48,3 +48,59 @@ keep it on for every session instead of only when triggered.
 
 The always-on mode is opt-in during install and is toggled per session with
 `stop adhd mode`.
+
+## no-slop
+
+**By** [Sascha Becker](https://github.com/saschb2b) ·
+[`saschb2b/skills`](https://github.com/saschb2b/skills/blob/main/skills/productivity/no-slop/SKILL.md)
+· [the post behind it](https://www.saschb2b.com/blog/aircraft-manual-anti-slop)
+
+The same job as `unslop`, done from an established standard rather than a
+list of banned words. It runs ASD-STE100 Simplified Technical English, the
+controlled language the aerospace industry standardised in 1986 so that
+maintenance manuals survived a non-native reader, plus the mechanics it
+adopts from the Microsoft Writing Style Guide. The author measured both
+approaches: a banned-word list cut slop by 3%, this system by 74%.
+
+Where it earns its keep is the order of work. It goes top down — restructure
+the document, then the paragraphs, then the sentences, then the word-level
+tells — on the argument that polishing sentences inside a structure that is
+itself slop is wasted effort. It also ships `slop-lint.mjs`, a read-only Node
+linter that scores violations per 100 words, so a rewrite can be measured
+against the draft it replaced rather than argued about.
+
+Overlaps `unslop` heavily. Keeping both means two sets of rules firing on the
+same writing task, and they disagree on contractions and em dashes. `unslop`
+still covers putting voice back in, which this one leaves alone.
+
+```bash
+npx skills@latest add saschb2b/skills --skill no-slop
+```
+
+The wider repo carries twenty-odd others, `comment-stinky` and `test-stinky`
+among them.
+
+## apple-design
+
+**By** [Emil Kowalski](https://github.com/emilkowalski) ·
+[`emilkowalski/skills`](https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md)
+
+Apple's interface and motion thinking translated to the web platform, drawn
+mainly from *Designing Fluid Interfaces* (WWDC 2018). Springs rather than
+duration-and-easing, gestures that stay interruptible mid-flight, momentum
+that respects where a finger actually left the screen, and the material and
+typography rules underneath. It is specific about values, which is the part
+an agent otherwise guesses.
+
+Worth having because agents have no taste in motion by default. They reach
+for `ease-in` on an enter animation, or a solid border where a semi-
+transparent shadow belongs, and the errors compound quietly across an
+interface.
+
+```bash
+npx skills@latest add emilkowalski/skills
+```
+
+That installs the set. It is mostly motion craft: `animate` for building one
+from scratch, `review-animations` for judging one, `animation-vocabulary` for
+naming the effect you can only describe.
