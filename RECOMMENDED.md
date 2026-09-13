@@ -49,6 +49,35 @@ keep it on for every session instead of only when triggered.
 The always-on mode is opt-in during install and is toggled per session with
 `stop adhd mode`.
 
+## attention-span
+
+**By** [Alex Greenshpun](https://github.com/alexgreensh) ·
+[`alexgreensh/attention-span`](https://github.com/alexgreensh/attention-span)
+
+Output styles rather than skills, so they change how Claude talks to you and
+leave how it codes alone. The flagship, `Attention-kind`, puts the answer in
+the first line, marks each point with `→` and bolds the words you need, so
+reading only the bold still gives you the whole answer. `Spartan` is the same
+shape with the warmth removed. `Rundown` is a TL;DR plus a status checklist,
+for standups and progress updates.
+
+What sets it apart is the benchmark. Twelve coding tasks with hidden test
+suites pass at the same rate with the style on and off, and output comes out
+about 43% shorter. No LLM judge is involved, and the harness is in the repo.
+
+Overlaps `i-have-adhd` above. That one is a skill kept on by hooks; this is a
+native output style picked in `/config`. Running both stacks two rulesets on
+every reply, so pick one as the default.
+
+```bash
+/plugin marketplace add alexgreensh/attention-span
+/plugin install attention-span
+```
+
+Then choose a style under `/config` → *Output style*. The plugin also adds
+`/attention-kind`, `/spartan`, `/rundown` and `/tldr` as user-invoked skills
+that cost no context until called. AGPL-3.0.
+
 ## no-slop
 
 **By** [Sascha Becker](https://github.com/saschb2b) ·
