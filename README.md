@@ -12,6 +12,8 @@ can use them.
 | [`kiss`](skills/kiss/SKILL.md) | Adversarial simplification pass over a repo, an architecture, or a piece of writing. Biased towards deletion. Fixes the obvious things itself and only escalates what needs a human opinion. |
 | [`claudesplaining`](skills/claudesplaining/SKILL.md) | Turns work-in-progress — a plan, a diff, an incident, an error — into one dense reference note you can eye-scan in under a minute. |
 | [`linear-views`](skills/linear-views/SKILL.md) | Drives Linear's custom views from the GraphQL API — issue and project views, pinned into sidebar folders, with subscriptions that ping you when something lands in one. Introspects and dry-runs against the live workspace instead of guessing the schema. |
+| [`baby-steps`](skills/baby-steps/SKILL.md) | Stops the agent from handing you nine commands when step 1 might fail. One step at a time, ready to paste into plain `sh` or csh, with every GUI click named, written for someone busy doing something else. An opt-in mode asks how far it may go (values, secrets, production), then does every step its tools allow and hands you the rest, each secret with a command to fetch it. |
+| [`clip`](skills/clip/SKILL.md) | Drives Clip, a zero-knowledge clipboard and file drop, from the terminal: sending and reading links, sharing Obsidian notes, and getting command output back from machines the agent cannot reach. A person runs every remote command, and the output comes back sealed and is read as untrusted data. |
 
 `linear-views` needs a `LINEAR_API_KEY` in the environment. It covers issue views,
 project views, pinning to the sidebar, sidebar folders and view subscriptions —
